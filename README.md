@@ -1,2 +1,18 @@
 # Unix-shell
-Implemented a simplified Unix shell supporting command execution, I/O redirection, background processes, and built-in commands. Focused on process management, error handling, and interactive mode.
+A simplified Unix shell implemented in C.
+
+## Features
+- External command execution
+- Input/output redirection
+- Background processes
+- Built-in commands (cd, echo, exit)
+
+## Technologies
+- C
+- Unix/Linux
+
+## How to run
+```bash
+make
+./shell
+
